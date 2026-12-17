@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+.coverage
 
 # Node
 node_modules/
@@ -44,3 +45,11 @@ backend/uploads/
 ml-service/artifacts/
 ml-service/data/
 
+# Test results / reports
+results_*.csv
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+uploads/
